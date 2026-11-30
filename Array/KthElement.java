@@ -15,7 +15,7 @@ public class KthElement {
                     mindx = j;
                 }
             }
-
+//swap
             int temp = arr[i];
             arr[i] = arr[mindx];
             arr[mindx] = temp;
