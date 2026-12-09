@@ -1,4 +1,4 @@
-public class wave_array {
+public class Wave_Array {
     
 
     static void sortInWave(int arr[]) {
