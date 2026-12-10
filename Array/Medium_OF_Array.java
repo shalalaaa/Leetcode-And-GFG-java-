@@ -1,4 +1,3 @@
-import java.util.*;
 public class Medium_Of_Array {
     public static double findMedianSortedArrays(int[] nums1, int[] nums2) {
 
